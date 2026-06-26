@@ -1,0 +1,187 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Clone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="navbar" id="navbar">
+      <a class="logo" href="#home" aria-label="Netflix clone home">
+        <img src="logo.png" alt="Netflix">
+      </a>
+
+      <div class="nav-actions">
+        <button class="lang-btn" type="button"><i class="fa-solid fa-globe"></i> English <i class="fa-solid fa-caret-down"></i></button>
+        <button class="sign-btn" type="button">Sign In</button>
+      </div>
+    </nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">Unlimited movies, shows and more</p>
+      <h1>Laughter, tears, thrills. Find it all in one place.</h1>
+      <h2>Starts at Rs. 149. Cancel anytime.</h2>
+      <p>Ready to watch? Enter your email to create or restart your membership.</p>
+
+      <form class="email-form">
+        <input type="email" placeholder="Email address" required aria-label="Email address">
+        <button type="submit">Get Started <i class="fa-solid fa-chevron-right"></i></button>
+      </form>
+    </section>
+  </header>
+
+  <main>
+    <section class="feature reveal">
+      <div class="feature-text">
+        <span>TV Experience</span>
+        <h2>Enjoy on your TV.</h2>
+        <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+      </div>
+      <div class="feature-image">
+        <img src="feature-1.png" alt="Netflix on TV">
+      </div>
+    </section>
+
+    <section class="feature reverse reveal">
+      <div class="feature-text">
+        <span>Offline Viewing</span>
+        <h2>Download your shows to watch offline.</h2>
+        <p>Save your favourites easily and always have something ready to watch.</p>
+      </div>
+      <div class="feature-image">
+        <img src="feature-2.png" alt="Download shows">
+      </div>
+    </section>
+
+    <section class="feature reveal">
+      <div class="feature-text">
+        <span>All Devices</span>
+        <h2>Watch everywhere.</h2>
+        <p>Stream unlimited movies and TV shows on your phone, tablet, laptop and TV.</p>
+      </div>
+      <div class="feature-image">
+        <img src="feature-3.png" alt="Watch on multiple devices">
+      </div>
+    </section>
+
+    <section class="feature reverse reveal">
+      <div class="feature-text">
+        <span>For Families</span>
+        <h2>Create profiles for kids.</h2>
+        <p>Send children on adventures with their favourite characters in a space made just for them.</p>
+      </div>
+      <div class="feature-image">
+        <img src="feature-4.png" alt="Kids profile">
+      </div>
+    </section>
+
+    <section class="trending reveal" aria-label="Popular picks">
+      <div class="section-heading">
+        <span>Preview Row</span>
+        <h2>Popular picks this week</h2>
+      </div>
+      <div class="movie-row">
+        <article class="movie-card">
+          <img src="header-image.png" alt="Action Night poster">
+          <div class="movie-info"><strong>01</strong><p>Action Night</p></div>
+        </article>
+        <article class="movie-card">
+          <img src="feature-1.png" alt="Comedy Rush poster">
+          <div class="movie-info"><strong>02</strong><p>Comedy Rush</p></div>
+        </article>
+        <article class="movie-card">
+          <img src="feature-2.png" alt="Mystery Box poster">
+          <div class="movie-info"><strong>03</strong><p>Mystery Box</p></div>
+        </article>
+        <article class="movie-card">
+          <img src="feature-3.png" alt="Family Time poster">
+          <div class="movie-info"><strong>04</strong><p>Family Time</p></div>
+        </article>
+        <article class="movie-card">
+          <img src="feature-4.png" alt="Drama Hour poster">
+          <div class="movie-info"><strong>05</strong><p>Drama Hour</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq reveal">
+      <div class="section-heading center">
+        <span>Questions</span>
+        <h2>Frequently asked questions</h2>
+      </div>
+
+      <div class="faq-list">
+        <article class="faq-item">
+          <button type="button">What is Netflix?<i class="fa-solid fa-plus"></i></button>
+          <p>Netflix is a streaming service with movies, series, documentaries and more. This page is a front-end clone made for practice.</p>
+        </article>
+        <article class="faq-item">
+          <button type="button">How much does Netflix cost?<i class="fa-solid fa-plus"></i></button>
+          <p>Plans vary by region. This clone uses sample pricing text for layout practice.</p>
+        </article>
+        <article class="faq-item">
+          <button type="button">Where can I watch?<i class="fa-solid fa-plus"></i></button>
+          <p>You can watch on TVs, phones, tablets, laptops and other supported devices.</p>
+        </article>
+        <article class="faq-item">
+          <button type="button">How do I cancel?<i class="fa-solid fa-plus"></i></button>
+          <p>Membership cancellation is usually handled from account settings. This clone is only a static UI.</p>
+        </article>
+        <article class="faq-item">
+          <button type="button">Is Netflix good for kids?<i class="fa-solid fa-plus"></i></button>
+          <p>Kids profiles can provide a more child-friendly viewing experience with parental controls.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta reveal">
+      <h2>Ready to watch?</h2>
+      <p>Enter your email to create or restart your membership.</p>
+      <form class="email-form compact">
+        <input type="email" placeholder="Email address" required aria-label="Email address">
+        <button type="submit">Get Started <i class="fa-solid fa-chevron-right"></i></button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Questions? Call 000-800-919-1694</p>
+    <div class="footer-grid">
+      <div>
+        <a href="#">FAQ</a>
+        <a href="#">Investor Relations</a>
+        <a href="#">Privacy</a>
+        <a href="#">Speed Test</a>
+      </div>
+      <div>
+        <a href="#">Help Centre</a>
+        <a href="#">Account</a>
+        <a href="#">Ways to Watch</a>
+        <a href="#">Media Centre</a>
+      </div>
+      <div>
+        <a href="#">Corporate Information</a>
+        <a href="#">Only on Netflix</a>
+        <a href="#">Jobs</a>
+        <a href="#">Cookie Preferences</a>
+      </div>
+      <div>
+        <a href="#">Contact Us</a>
+        <a href="#">Legal Notices</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+    <button class="lang-btn" type="button"><i class="fa-solid fa-globe"></i> English <i class="fa-solid fa-caret-down"></i></button>
+    <small>Netflix India - front-end clone project</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
